@@ -3,8 +3,8 @@ class ClaudeTokens < Formula
 
   desc "Live terminal TUI tracking Claude Code token usage and cost estimates"
   homepage "https://github.com/Bernardo-Andreatta/terminal-claude-token-usage"
-  url "https://github.com/Bernardo-Andreatta/terminal-claude-token-usage/archive/refs/tags/v1.2.0.tar.gz"
-  sha256 "3331ffc3818a914fbc5d08c4690433adfdc793d5b71dd5779ec33d224b569784"
+  url "https://github.com/Bernardo-Andreatta/terminal-claude-token-usage/archive/refs/tags/v1.3.0.tar.gz"
+  sha256 "43bbc995e0a17cac01f262d59fde12967c00f46ed218e12bc7cb66d6d27d534b"
   license "MIT"
   head "https://github.com/Bernardo-Andreatta/terminal-claude-token-usage.git", branch: "main"
 
